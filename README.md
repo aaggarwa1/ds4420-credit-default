@@ -1,9 +1,7 @@
 # Predicting Credit Card Default
-
 **DS4420 – Advanced Machine Learning**
 
 ## Project Overview
-
 This project focuses on predicting credit card default using two machine learning models: Bayesian Logistic Regression and a Multilayer Perceptron (MLP) neural network.
 
 We use customer demographic information, credit limits, bill amounts, and repayment history to examine how well these models identify potential defaults. In addition to comparing predictive performance, we look at the differences between the two approaches, particularly the interpretability of Bayesian Logistic Regression and the predictive performance of the MLP.
